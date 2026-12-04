@@ -71,7 +71,7 @@ export const coRegistrationQuestions: RegistrationQuestion[] = [
     question: "Umawiamy jazdy testowe topowych marek, która z nich trafia w Twój gust?",
     prop: "prop49",
     filter: (consents) => true,
-    options: ["Hyundai", "Nissan", "KIA", "BMW", "ŠKODA", "Toyota", "Mazda", "Ford", "Marki chińskie", "samochód elektryczny", "nie jestem zainteresowany/a"], 
+    options: ["Hyundai", "Nissan", "KIA", "Audi", "ŠKODA", "Toyota", "Mazda", "Ford", "Marki chińskie", "samochód elektryczny", "nie jestem zainteresowany/a"], 
 },
   {
     type: "radio",
