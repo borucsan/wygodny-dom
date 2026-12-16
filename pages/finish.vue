@@ -27,6 +27,11 @@
                             
                             <span class="text-sm">PS. Jeżeli nie masz emaila w&nbsp;skrzynce głównej, sprawdź inne foldery i&nbsp;spam.</span>
                             <div class="mx-auto mt-4 flex justify-center">
+                                <a href="https://ad.doubleclick.net/ddm/trackclk/N9638.2278906SALELIFTER/B9936009.440700672;dc_trk_aid=633845269;dc_trk_cid=270453314;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1" target="_blank" rel="noopener noreferrer">
+                                    <img src="assets/images/provident-banner.png" alt="Baner Provident" class="max-w-full h-auto">
+                                </a>
+                            </div>
+                            <div class="mx-auto mt-4 flex justify-center">
                                 <a href="https://rejestracja.bo-panel.pl/?s=SL" target="_blank" rel="noopener noreferrer">
                                     <img src="assets/images/bo-banner-2.png" alt="Baner BO" class="max-w-full h-auto">
                                 </a>
