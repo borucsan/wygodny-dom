@@ -178,7 +178,7 @@ export const coRegistrationQuestions: RegistrationQuestion[] = [
    {
     type: "radio",
     question: "Czy wiesz, że możesz dostać gotówkę za samochód i nadal nim jeździć bez żadnych ograniczeń?",
-    filter: (consents) => true,
+    filter: (consents) => false,
     class: "in-row1",
     prop: "prop95",
     options: [
@@ -217,14 +217,6 @@ export const coRegistrationQuestions: RegistrationQuestion[] = [
     filter: (consents) => true,
     options: ["tak, we frankach szwajcarskich", "tak, w euro", "tak, kredyt hipoteczny w złotówkach", "tak, pożyczkę / kredyt gotówkowy w złotówkach", "nie posiadam takich kredytów"],
   },
-	 {
-        type: "radio",
-        question: 'Co daje Ci największe poczucie spokoju o przyszłość swoją i Twoich bliskich?',
-        prop: 'prop72',
-        filter: (consents, user, data) => true,
-        options: ['aktywna polisa na życie, którą już posiadam', 'dopiero szukam dobrego zabezpieczenia', 'chcę dowiedzieć się, ile kosztuje taka ochrona', 'nie zastanawiam się nad tym teraz'],
-        inisTrack: 'cpl_polsatbox'
-    },
   {
         type: "radio",
         question: 'Chcesz bezpłatnie sprawdzić swój poziom angielskiego i poznać ofertę Tutlo? 🗽🌍💂',
@@ -232,6 +224,24 @@ export const coRegistrationQuestions: RegistrationQuestion[] = [
         filter: (consents, user, data) => true,
         options: ['tak, chcę sprawdzić swój angielski', 'chcę otrzymać informację o aktualnych promocjach', 'nie jestem zainteresowany'],
         inisTrack: 'cpl_profilowe_5_jezyk'
+    },
+	  {
+        type: "radio",
+        question: 'Potrzeba dodatkowej gotówki? Weź nawet 250 000 zł w Alior Banku, RRSO 9,15%',
+        prop: 'prop86',
+        filter: (consents, user, data) => true,
+        options: ['sprawdzam szczegóły', 'chcę wiedzieć więcej', 'nie potrzebuję pożyczki'],
+        legal: {
+            preview: "Rzeczywista Roczna Stopa Oprocentowania (RRSO) pożyczki gotówkowej wynosi 9,15%; całkowita kwota pożyczki: 41 800 zł; całkowita kwota do zapłaty: 50 262,49 zł; oprocentowanie stałe: 8,79%; całkowity koszt pożyczki: 8462,49 zł, w tym prowizja: 0 zł (0%), odsetki: 8462,49 zł; 51 miesięcznych rat, w tym 50 równych rat w wysokości 985,55 zł, ostatnia rata: 984,99 zł. Kalkulacja została dokonana na 15.03.2026 r. na reprezentatywnym przykładzie.",
+            more: "Okres kredytowania od 3 miesięcy do 10 lat. Z oferty specjalnej mogą skorzystać klienci indywidualni, którzy nie posiadali w Alior Banku pożyczek gotówkowych lub kredytów konsolidacyjnych w żadnym z 36 miesięcy poprzedzających miesiąc złożenia wniosku. Z oferty można skorzystać tylko raz. Ostateczne warunki kredytowania zależą od zdolności kredytowej klienta, kwoty pożyczki, okresu kredytowania, daty wypłaty pożyczki, daty płatności pierwszej raty oraz wymaganych przez bank zabezpieczeń. Taryfa opłat i prowizji Alior Banku SA dla Klientów Indywidualnych jest dostępna w placówkach i na stronie internetowej banku. Wyliczenia kalkulatora mają charakter szacunkowy, opierają się na parametrach z reprezentatywnego przykładu i nie stanowią oferty kredytowej w rozumieniu art. 66 §1 Kodeksu cywilnego.\n\nAlior Bank SA, ul. Chmielna 69, 00-801 Warszawa, Sąd Rejonowy dla m.st. Warszawy w Warszawie, XIII Wydział Gospodarczy, KRS: 0000305178, REGON: 141387142, NIP: 1070010731, kapitał zakładowy: 1 305 539 910 zł (opłacony w całości).",
+        },
+	{
+        type: "radio",
+        question: 'Co daje Ci największe poczucie spokoju o przyszłość swoją i Twoich bliskich?',
+        prop: 'prop72',
+        filter: (consents, user, data) => true,
+        options: ['aktywna polisa na życie, którą już posiadam', 'dopiero szukam dobrego zabezpieczenia', 'chcę dowiedzieć się, ile kosztuje taka ochrona', 'nie zastanawiam się nad tym teraz'],
+        inisTrack: 'cpl_polsatbox'
     },
 	{
         type: "radio",
@@ -252,7 +262,7 @@ export const coRegistrationQuestions: RegistrationQuestion[] = [
         type: "radio",
         question: 'Mamy dla Ciebie bonus: darmowe miesiące telewizji w Polsat Box! Chcesz poznać szczegóły?',
         prop: 'prop90',
-        filter: (consents, user, data) => true,
+        filter: (consents, user, data) => false,
         options: ['tak, poproszę o ofertę', 'nie, nie potrzebuję telewizji'],
         inisTrack: 'cpl_polsatbox'
     },
@@ -266,7 +276,6 @@ export const coRegistrationQuestions: RegistrationQuestion[] = [
             preview: "Rzeczywista Roczna Stopa Oprocentowania (RRSO) pożyczki gotówkowej wynosi 9,15%; całkowita kwota pożyczki: 41 800 zł; całkowita kwota do zapłaty: 50 262,49 zł; oprocentowanie stałe: 8,79%; całkowity koszt pożyczki: 8462,49 zł, w tym prowizja: 0 zł (0%), odsetki: 8462,49 zł; 51 miesięcznych rat, w tym 50 równych rat w wysokości 985,55 zł, ostatnia rata: 984,99 zł. Kalkulacja została dokonana na 15.03.2026 r. na reprezentatywnym przykładzie.",
             more: "Okres kredytowania od 3 miesięcy do 10 lat. Z oferty specjalnej mogą skorzystać klienci indywidualni, którzy nie posiadali w Alior Banku pożyczek gotówkowych lub kredytów konsolidacyjnych w żadnym z 36 miesięcy poprzedzających miesiąc złożenia wniosku. Z oferty można skorzystać tylko raz. Ostateczne warunki kredytowania zależą od zdolności kredytowej klienta, kwoty pożyczki, okresu kredytowania, daty wypłaty pożyczki, daty płatności pierwszej raty oraz wymaganych przez bank zabezpieczeń. Taryfa opłat i prowizji Alior Banku SA dla Klientów Indywidualnych jest dostępna w placówkach i na stronie internetowej banku. Wyliczenia kalkulatora mają charakter szacunkowy, opierają się na parametrach z reprezentatywnego przykładu i nie stanowią oferty kredytowej w rozumieniu art. 66 §1 Kodeksu cywilnego.\n\nAlior Bank SA, ul. Chmielna 69, 00-801 Warszawa, Sąd Rejonowy dla m.st. Warszawy w Warszawie, XIII Wydział Gospodarczy, KRS: 0000305178, REGON: 141387142, NIP: 1070010731, kapitał zakładowy: 1 305 539 910 zł (opłacony w całości).",
         },
-      },
   {
     type: "radio",
     question: "Czy wiesz, że już od 1,30 zł dziennie możesz zabezpieczyć swoją przyszłość?",
