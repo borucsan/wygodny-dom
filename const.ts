@@ -71,7 +71,7 @@ export const coRegistrationQuestions: RegistrationQuestion[] = [
     question: "Umawiamy jazdy testowe topowych marek, która z nich trafia w Twój gust?",
     prop: "prop49",
     filter: (consents) => true,
-    options: ["Hyundai", "Nissan", "KIA", "Audi", "ŠKODA", "Toyota", "Mazda", "Ford", "Marki chińskie", "samochód elektryczny", "nie jestem zainteresowany/a"], 
+    options: ["Hyundai", "Nissan", "VW", "Audi", "ŠKODA", "Toyota", "Mazda", "Marki chińskie", "samochód elektryczny", "nie jestem zainteresowany/a"], 
 },
   {
     type: "radio",
@@ -108,7 +108,7 @@ export const coRegistrationQuestions: RegistrationQuestion[] = [
     question:
       'Lekarze bez Granic to niezależna medyczna organizacja humanitarna niosąca pomoc przy konfliktach zbrojnych, epidemiach, katastrofach naturalnych.<br>Które działania Lekarzy bez Granic chcesz wesprzeć?:',
     prop: "prop70",
-    filter: () => true,
+    filter: () => false,
     class: "in-row-images-3",
     options: [
       { label: "leczenie niedożywienia", img: "/img/image39.jpg" },
